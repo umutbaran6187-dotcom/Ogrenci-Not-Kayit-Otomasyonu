@@ -27,4 +27,4 @@ Projenin çalışması için MS SQL Server üzerinde **OkulDB** isimli bir veri 
 3. Projeyi Visual Studio üzerinden derleyip `Start` butonuna basarak çalıştırabilirsiniz.
 
 ---
-*Not: Bu proje, yapay zeka mentörlüğünde; kopyala-yapıştır mimarilerden uzak durularak, her kod satırının mantığı ve veri tabanı çalışma prensipleri sorgulanarak/öğrenilerek geliştirilmiştir.*
+
